@@ -1,9 +1,10 @@
 Welcome to the MultiotpCPV2RDP wiki!
 
 The MultiotpCPV2RDP has been enhanced and wrapped in an installer: https://github.com/multiOTP/multiOTPCredentialProvider/raw/master/installer/multiOTPCredentialProvider.exe
-- supports both local and domain users
-- forced OTP check for RDP
-- forced or disabled check of OTP for local logons
+- [Receive an OTP by SMS] link can be displayed or not
+- UPN username format can be sent to the multiOTP server
+- Full support for login@domain.name UPN notation
+- Removed digit OTP only check for the OTP field
 - client executable of multiOTP is automatically installed and configured
 - multiOTP Credential Provider is only activated if the authentication test is passed successfully
 - DLL and EXE files are digitally signed
